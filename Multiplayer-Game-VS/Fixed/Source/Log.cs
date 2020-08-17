@@ -4,7 +4,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace Game.Server
+namespace Game.Fixed
 {
     public static class Log
     {
