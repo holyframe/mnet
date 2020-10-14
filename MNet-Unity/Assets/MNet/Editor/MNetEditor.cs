@@ -22,12 +22,10 @@ namespace MNet
 {
     public static class MNetEditor
     {
-        public const string Path = "MNet/";
-
-        [MenuItem(Path + "Configuration", false, 0)]
+        [MenuItem(MNetAPI.Path + "Configuration", false, 0)]
         static void Configuration()
         {
-            var asset = NetworkAPIConfig.Load();
+            var asset = MNetAPIConfig.Load();
 
             Selection.activeObject = asset;
         }
