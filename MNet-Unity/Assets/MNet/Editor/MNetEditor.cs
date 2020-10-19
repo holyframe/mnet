@@ -22,7 +22,7 @@ namespace MNet
 {
     public static class MNetEditor
     {
-        [MenuItem(MNetAPI.Path + "Configuration", false, 0)]
+        [MenuItem(NetworkAPI.Path + "Configuration", false, 0)]
         static void Configuration()
         {
             var asset = MNetAPIConfig.Load();
