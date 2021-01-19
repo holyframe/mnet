@@ -24,7 +24,7 @@ using System.Threading.Tasks;
 
 namespace MNet.Example
 {
-    public class Sandbox : MonoBehaviour
+    public class Sandbox : NetworkBehaviour
     {
         [RuntimeInitializeOnLoadMethod]
         static void OnLoad()
