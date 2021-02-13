@@ -23,13 +23,13 @@ namespace MNet
 {
 	public class ScenesLoad : NetworkBehaviour
 	{
-		public GameScene[] scenes = default;
+		public GameScene scene = default;
 
 		public LoadSceneMode mode = LoadSceneMode.Single;
 
 		void Request()
         {
-			NetworkAPI.Room.Scenes.Load(mode, scenes);
+			NetworkAPI.Room.Scenes.Load.Request(scene, mode);
 		}
 
 #if UNITY_EDITOR
